@@ -87,7 +87,7 @@ If however you will be retrieving your version number from a JSON object that do
 ```csharp
 internal class MyJsonFile
 {
-    // All we need to know is the property which holds the version number (MUST BE A STRING)
+    // All we need to know is the property which holds the version number (must be a string!)
     public string MyVersion { get; set; }
 }
 ```
