@@ -6,7 +6,7 @@ In other words, I won't be giving you a tutorial on how to mod Subnautica here. 
 ## Getting Started
 The `Straitjacket.Utility.VersionChecker` class is the main API between your mod and VersionChecker.
 
-To use it in your projects, you'll need to include a reference to the `Straitjacket.Utility.VersionChecker.dll` assembly found in `Subnautica\QMods\VersionChecker` in your project.
+To use it in your projects, you'll need to include a reference to the `Straitjacket.Utility.VersionChecker.dll` assembly found in `Subnautica\QMods\VersionChecker` in your project. The XML documentation file `Straitjacket.Utility.VersionChecker.xml` will provide your IDE with documentation tooltips for working with the API.
 
 You'll also need to add `VersionChecker` to your mods dependencies in its `mod.json` file:
 ```
