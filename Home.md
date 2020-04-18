@@ -75,7 +75,9 @@ namespace MyMod
             var harmony = HarmonyInstance.Create("com.<my-name>.<my-mod-name>");
             harmony.PatchAll(Assembly.GetExecutingAssembly());
 
-            VersionChecker.Check<ModJson>("https://github.com/<my-github>/<my-mod>/raw/master/version.txt");
+            VersionChecker.Check<ModJson>(
+                "https://github.com/<my-github>/<my-mod>/raw/master/mod.json"
+            );
         }
     }
 }
