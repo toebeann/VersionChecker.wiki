@@ -1,0 +1,1 @@
+[Getting Started](https://github.com/tobeyStraitjacket/VersionChecker/wiki#getting-started)
