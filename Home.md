@@ -92,7 +92,7 @@ internal class MyJsonFile
 }
 ```
 
-and then define the property when you call `VersionChecker.Check`:
+and then pass the name of the property when you call `VersionChecker.Check`:
 ```csharp
 VersionChecker.Check<MyJsonFile>(
     "https://github.com/<my-github>/<my-mod>/raw/master/myJsonFile.json",
