@@ -27,7 +27,7 @@ Under the hood, `VersionChecker` uses .NET's own [Assembly Versioning](https://d
 
 If you're not planning to host a public Git repository for your mod (which we *highly* recommend you do), then you will need to find an alternative method to host your latest version number online. This could be done for example either as a static file which you have to make sure you remember to manually update every time you release a new version, or you could look into using the Nexus Mods public API to get your latest version number from there.
 
-## Usage
+## Basic Usage
 Once you have a version number online to track, the rest is simple: You merely need to ask `VersionChecker` to check the version number somewhere in your mod, for instance in its entry point:
 
 ```csharp
@@ -53,7 +53,7 @@ namespace MyMod
 }
 ```
 
-### JSON Deserialisation
+## JSON Deserialisation
 If you are storing your version number in a JSON format rather than plain text - e.g. in your `mod.json` file - you will need to provide a bare-bones class describing the property within the JSON object that holds the version number, and use the generic method overload `VersionChecker.Check<T>(string URL, string versionProperty = "Version", Version currentVersion = null, string displayName = null)`. Note the second argument `versionProperty` which describes the name of the `property` which holds the version number in the `type` `T`. Since a typical use case will be retrieving the version number from a `mod.json` file, `versionProperty` is set to `"Version"` by default, and `Straitjacket.Utility.ModJson` is a bare-bones class set up specifically for this purpose:
 
 ```csharp
@@ -96,7 +96,7 @@ VersionChecker.Check<MyJsonFile>(
 );
 ```
 
-### Passing the Current Version Number
+## Passing the Current Version Number
 By default, `VersionChecker` will retrieve the current version number of your mod from its currently executing assembly. If you prefer to pass the version number manually however, you can pass it via the optional `Version currentVersion` argument:
 ```csharp
 VersionChecker.Check<ModJson>(
@@ -105,7 +105,7 @@ VersionChecker.Check<ModJson>(
 );
 ```
 
-### Passing a Custom Display Name for Your Mod
+## Passing a Custom Display Name for Your Mod
 By default, `VersionChecker` will use the name of your mod's assembly title as its display name. You can customise this by passing it via the optional `string displayName` argument:
 ```csharp
 VersionChecker.Check<ModJson>(
