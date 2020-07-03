@@ -15,7 +15,7 @@ Really, it's up to you how you achieve this. But the *easiest* and **recommended
 
 **Note**: We need the *raw* link, not the blob. For example, for VersionChecker, the correct link is: "https://github.com/tobeyStraitjacket/VersionChecker/raw/master/VersionChecker/mod.json".
 
-## Editing your `mod.json` for VersionChecker
+## Editing Your `mod.json` for VersionChecker
 You just need to add a simple VersionChecker property to your `mod.json` containing information about where to find your latest mod.json version.
 Here's the `mod.json` we use for VersionChecker, as an example:
 ```json
