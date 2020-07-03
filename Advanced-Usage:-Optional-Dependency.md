@@ -1,5 +1,6 @@
 If you would rather not make VersionChecker a requirement for your mod and would instead prefer to make it an optional add-on for your users, please follow this guide.
-**Note**: Making VersionChecker an optional dependency currently requires use of `System.Reflection`, which is easy to mess up and not for the faint of heart. Because of this, we recommend where possible that you instead make VersionChecker a _requirement_ if you are a novice modder.
+
+**Note**: Making VersionChecker an optional dependency currently requires use of `System.Reflection`, which is easy to mess up and not for the faint of heart. Because of this, we recommend where possible that you instead make VersionChecker a _requirement_ if you are a novice modder. Please see [Getting Started](https://github.com/tobeyStraitjacket/VersionChecker/wiki#getting-started) for details.
 
 ## Adding VersionChecker as an Optional Dependency to `mod.json`
 Because you will be making VersionChecker an optional dependency, you must add it to your `mod.json`'s `LoadAfter` property (adding one if you don't have one) to ensure VersionChecker is loaded before your mod. If VersionChecker doesn't exist in QMods, your mod will work as normal. If it does, VersionChecker will load first, which ensures it is ready to be called from your mod.
