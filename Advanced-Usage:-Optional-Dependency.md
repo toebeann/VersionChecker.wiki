@@ -49,7 +49,7 @@ public class MyMod {
             if (versionCheck != null) {
                 // Code in here only executes if we found the VersionChecker.Check method
                 versionCheck.Invoke(null, new object[] {
-                    "https://github.com/<my-github>/<my-mod>/raw/master/version.txt" // URL where version can be tracked online
+                    "https://github.com/<my-github>/<my-mod>/raw/master/version.txt", // URL where version can be tracked online
                     new Version("1.2.3"), // Current version of the mod, if null VersionChecker will figure it out
                     "MyMod" // Display name of your mod for VersionChecker to use, or null to let VersionChecker figure it out
                 });
@@ -93,7 +93,7 @@ public class MyMod {
             if (versionCheck != null) {
                 // Code in here only executes if we found the VersionChecker.Check method
                 versionCheck.Invoke(null, new object[] {
-                    "https://github.com/<my-github>/<my-mod>/raw/master/version.txt" // URL where version can be tracked online,
+                    "https://github.com/<my-github>/<my-mod>/raw/master/mod.json", // URL where version can be tracked online,
                     "Version", // the property in the .json file to get the version from, CANNOT BE NULL
                     null, // Current version of the mod, if null VersionChecker will figure it out
                     null // Display name of your mod for VersionChecker to use, or null to let VersionChecker figure it out
@@ -143,7 +143,7 @@ public class MyMod {
             if (versionCheck != null) {
                 // Code in here only executes if we found the VersionChecker.Check method
                 versionCheck.Invoke(null, new object[] {
-                    "https://github.com/<my-github>/<my-mod>/raw/master/version.txt" // URL where version can be tracked online,
+                    "https://github.com/<my-github>/<my-mod>/raw/master/mod.json", // URL where version can be tracked online,
                     "MyVersion", // the property in the .json file to get the version from, CANNOT BE NULL
                     null, // Current version of the mod, if null VersionChecker will figure it out
                     null // Display name of your mod for VersionChecker to use, or null to let VersionChecker figure it out
