@@ -10,7 +10,7 @@ To work with VersionChecker your mod needs two things:
 
 And that's it!
 
-**Please consider adding VersionChecker to your Requirements on Nexus Mods**. Not only does this increase awareness of VersionChecker which leads to more players keeping their mods up-to-date - which is good for everybody - it also helps us to keep track of which mods are making use of VersionChecker, enabling us to focus on making sure everything is working correctly - which is good for you!
+**Please consider adding VersionChecker to your Requirements on Nexus Mods** (with a note mentioning that it's optional). Not only does this increase awareness of VersionChecker which leads to more players keeping their mods up-to-date - which is good for everybody - it also helps us to keep track of which mods are making use of VersionChecker, enabling us to focus on making sure everything is working correctly - which is good for you!
 
 **NOTE**: *Don't* add VersionChecker as a reference to your project! You don't need to do this, and in fact doing so means that your mod won't load unless the user has it installed, which is not the intended use case for VersionChecker!
 
