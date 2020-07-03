@@ -19,7 +19,7 @@ You'll also need to add `VersionChecker` to your mods dependencies in its `mod.j
 }
 ```
 
-Don't forget to also include VersionChecker in your mod's requirements on Nexus Mods!
+**Don't forget to also include VersionChecker in your mod's requirements on Nexus Mods!**
 
 ## Versioning Schema Requirements
 Under the hood, `VersionChecker` uses .NET's own [Assembly Versioning](https://docs.microsoft.com/en-us/dotnet/standard/assembly/versioning) versioning schema when comparing version numbers. This means that to work properly, your version numbering should be compatible. Assembly versioning can have a maximum of 4 segments in the version number (e.g. `1.2.3.4`), and all segments must be numerical. Assembly versioning follows the format of MAJOR.MINOR.BUILD.REVISION. [Semantic Versioning (SemVer)](https://semver.org) (MAJOR.MINOR.PATCH) can be considered compatible *as long as all segments of the version number are numerical*, e.g. `1.2.3` and `1.2` are compatible version numbers, but `1.2.0-alpha.2` is not.
