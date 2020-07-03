@@ -1,4 +1,3 @@
-# Advanced Usage: Optional Dependency
 If you would rather not make VersionChecker a requirement for your mod and would instead prefer to make it an optional add-on for your users, please follow this guide.
 **Note**: Making VersionChecker an optional dependency currently requires use of `System.Reflection`, which is easy to mess up and not for the faint of heart. Because of this, we recommend where possible that you instead make VersionChecker a _requirement_ if you are a novice modder.
 
