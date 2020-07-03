@@ -11,5 +11,3 @@
 [Passing the Current Version Number](https://github.com/tobeyStraitjacket/VersionChecker/wiki#passing-the-current-version-number)
 
 [Passing a Custom Display Name for Your Mod](https://github.com/tobeyStraitjacket/VersionChecker/wiki#passing-a-custom-display-name-for-your-mod)
-
-[Advanced Usage: Optional Dependency](https://github.com/tobeyStraitjacket/VersionChecker/wiki/Advanced-Usage:-Optional-Dependency)
