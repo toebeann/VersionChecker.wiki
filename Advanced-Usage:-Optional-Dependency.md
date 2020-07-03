@@ -27,8 +27,8 @@ Please see the [Tracking Your Latest Version](https://github.com/tobeyStraitjack
 
 You also **must not** add `VersionChecker` to your projects references. This will cause your mod to fail to load for users who do not have `VersionChecker` installed - adding it to your references tells .NET that it *must* be available.
 
-## Tracking Your Version Number Via a .txt
-As with the the basic implementation, you need to invoke `VersionChecker`'s `static` `Check` method. The only snag is, you can't reference the `VersionChecker` assembly, so you can't just call `VersionChecker.Check` as normal. Because of this, we'll have to use `System.Reflection` and `Harmony`'s `AccessTools` API to get the job done:
+## Tracking Your Version Number Via a .txt File
+As with the the basic implementation, you need to invoke `VersionChecker`'s `static` `Check` method. The only snag is, you can't reference the `VersionChecker` assembly, so you can't just call `VersionChecker.Check` as normal. Because of this, you'll have to use `System.Reflection` and `Harmony`'s `AccessTools` API to get the job done:
 
 ```csharp
 using System;
