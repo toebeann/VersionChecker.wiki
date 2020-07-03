@@ -1,13 +1,3 @@
 [VersionChecker Wiki](https://github.com/tobeyStraitjacket/VersionChecker/wiki)
 
-[Versioning Schema Requirements](https://github.com/tobeyStraitjacket/VersionChecker/wiki#versioning-schema-requirements)
-
-[Tracking Your Latest Version](https://github.com/tobeyStraitjacket/VersionChecker/wiki#tracking-your-latest-version)
-
-[Basic Usage](https://github.com/tobeyStraitjacket/VersionChecker/wiki#usage)
-
-[JSON Deserialisation](https://github.com/tobeyStraitjacket/VersionChecker/wiki#json-deserialisation)
-
-[Passing the Current Version Number](https://github.com/tobeyStraitjacket/VersionChecker/wiki#passing-the-current-version-number)
-
-[Passing a Custom Display Name for Your Mod](https://github.com/tobeyStraitjacket/VersionChecker/wiki#passing-a-custom-display-name-for-your-mod)
+[Making Your Mod Compatible](https://github.com/tobeyStraitjacket/VersionChecker/wiki#making-your-mod-compatible)
