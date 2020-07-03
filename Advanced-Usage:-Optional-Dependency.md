@@ -1,6 +1,6 @@
 If you would rather not make VersionChecker a requirement for your mod and would instead prefer to make it an optional add-on for your users, please follow this guide.
 
-**Note**: Making VersionChecker an optional dependency currently requires use of `System.Reflection`, which is easy to mess up and not for the faint of heart. Because of this, we recommend where possible that you instead make VersionChecker a _requirement_ if you are a novice modder. Please see [Getting Started](https://github.com/tobeyStraitjacket/VersionChecker/wiki#getting-started) for details.
+**Note**: Making VersionChecker an optional dependency currently requires use of `System.Reflection`, which is easy to mess up and not for the faint of heart. It is also less performant than simply calling `VersionChecker.Check`. Because of this, we recommend where possible that you instead make VersionChecker a _requirement_ if you are a novice modder. Please see [Getting Started](https://github.com/tobeyStraitjacket/VersionChecker/wiki#getting-started) for details.
 
 It is recommended that you still add `VersionChecker` to the list of your mod's requirements on Nexus Mods even if you are making it optional. This makes it easier for us to track what mods are using `VersionChecker`, which helps us keep things running smoothly.
 
