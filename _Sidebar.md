@@ -1,4 +1,4 @@
-[Getting Started](https://github.com/tobeyStraitjacket/VersionChecker/wiki#getting-started)
+[VersionChecker Wiki](https://github.com/tobeyStraitjacket/VersionChecker/wiki)
 
 [Versioning Schema Requirements](https://github.com/tobeyStraitjacket/VersionChecker/wiki#versioning-schema-requirements)
 
