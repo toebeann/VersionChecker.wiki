@@ -78,12 +78,12 @@ Here's the `mod.json` we use for VersionChecker, as an example:
     "Id": "VersionChecker",
     "DisplayName": "VersionChecker",
     "Author": "Tobey Blaber",
-    "Version": "1.1.1",
+    "Version": "1.1.2.1",
     "AssemblyName": "Straitjacket.Utility.VersionChecker.dll",
     "Enable": true,
     "Game": "Both",
     "VersionDependencies": {
-        "SMLHelper": "2.7.0"
+        "SMLHelper": "2.8"
     },
     "VersionChecker": {
         "LatestVersionURL": "https://github.com/tobeyStraitjacket/VersionChecker/raw/master/VersionChecker/mod.json"
