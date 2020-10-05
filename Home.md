@@ -5,7 +5,7 @@ If you are not a modder, simply [install VersionChecker](https://www.nexusmods.c
 
 ## Making Your Mod Compatible
 To work with VersionChecker your mod needs two things:
-- You must use Assembly Versioning for your mod's version number (both in the `mod.json` and on Nexus Mods)
+- You must use [Assembly Versioning](https://docs.microsoft.com/en-us/dotnet/standard/assembly/versioning#assembly-version-number) (also required by QModManager) for your mod's version number - both in the `mod.json` and on Nexus Mods
 - A simple edit to your `mod.json` to link your mod to your Nexus Mods page
 
 And that's it!
@@ -58,6 +58,10 @@ Note that for VersionChecker we ship a different a `mod.json` file for both the 
 }
 ```
 
+During development, you might notice that you'll put an update on Nexus Mods and find that you're not getting notified instantly in-game with an outdated version of your mod. This is normal, for the following reasons:
+1. By default, VersionChecker does not check for updates every time you launch the game, and limits to hourly checks. You can change it to always check on game launch if you'd like via the in-game mod options menu, but I actually recommend deleting the `LastChecked` property from VersionChecker's `config.json` instead. This will force VersionChecker to check for updates the next time the game is launched.
+1. When interacting with the Nexus Mods API, we make use of a 30 minute cache to store the data. This is to prevent rate-limiting, enforced by Nexus Mods. The end result is that it can take up to 30 minutes before VersionChecker will detect an update, but this also depends on the previous point. So, wait approx. 30 minutes and delete the `LastChecked` property from VersionChecker's `config.json` before verifying that VersionChecker has detected your update.
+
 ## Legacy Support
 Prior to VersionChecker 1.2, we also used the `VersionChecker` property in your `mod.json` to point to an online version of your `mod.json`, which would always reflect the latest version number of your mod.
 
@@ -95,3 +99,10 @@ Note that `VersionChecker` property. It's a dictionary, with the property `Lates
 
 #### Why didn't you just add `LatestVersionURL` without making it part of the `VersionChecker` dictionary/property?
 Simply put, I plan to extend the developer-focused features of VersionChecker, and to do so I'll be using more properties in `mod.json`. Wrapping them all in a `VersionChecker` dictionary avoids polluting the `mod.json` namespace more than we need to.
+
+## Bypassing the Nexus Mods API Cache
+**Please be aware that the following information is for impatient developers only and presents a security risk so use this information at your own risk!**
+
+As noted above, when interacting with the Nexus Mods API, VersionChecker makes use of a cache for storing data, which can slow down the rate at which you receive updates. If you wish to bypass this, you can make use of the `apikey` command in-game to provide your own Nexus Mods API key to VersionChecker, and it will use the API key provided whenever it checks for updates and no longer rely on a cache - however: **you will be responsible for your own rate-limiting!** It is **_highly recommended_** to only use this feature for testing in development, as storing your API key via a mod which could be interecepted by another mod is an **obvious security risk!**
+
+Make sure to use `apikey unset` which deletes any reference to your API key that VersionChecker held, and reset your API key via Nexus Mods when you are finished testing to ensure anyone who _had_ intercepted it can no longer make use of it.
