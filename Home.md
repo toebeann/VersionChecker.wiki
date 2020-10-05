@@ -29,7 +29,7 @@ Here's the `mod.json` we use for VersionChecker on Subnautica, as an example:
     "Enable": true,
     "Game": "Subnautica",
     "VersionDependencies": {
-        "SMLHelper": "2.7.0"
+        "SMLHelper": "2.9"
     },
     "NexusId": {
         "Subnautica": "467"
@@ -49,7 +49,7 @@ Note that for VersionChecker we ship a different a `mod.json` file for both the 
     "Enable": true,
     "Game": "Both",
     "VersionDependencies": {
-        "SMLHelper": "2.7.0"
+        "SMLHelper": "2.9"
     },
     "NexusId": {
         "Subnautica": "467",
